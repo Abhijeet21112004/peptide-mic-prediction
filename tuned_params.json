@@ -1,0 +1,104 @@
+{
+  "ridge_esm650_sqrt": {
+    "config": "ridge_esm650_sqrt",
+    "baseline": 0.3487282303149012,
+    "best": 0.35478169255307224,
+    "improvement": 0.006053462238171048,
+    "params": {
+      "alpha": 54.18512501078589
+    },
+    "trials": 40,
+    "seconds": 87.05560064315796
+  },
+  "knn_esm650_sqrt": {
+    "config": "knn_esm650_sqrt",
+    "baseline": 0.29618192546027056,
+    "best": 0.31417640333524177,
+    "improvement": 0.017994477874971215,
+    "params": {
+      "n_neighbors": 4
+    },
+    "trials": 40,
+    "seconds": 39.42162203788757
+  },
+  "svr_esm650_sqrt": {
+    "config": "svr_esm650_sqrt",
+    "baseline": 0.32820893473533475,
+    "best": 0.41046642777955156,
+    "improvement": 0.08225749304421681,
+    "params": {
+      "C": 55.896690010003425,
+      "epsilon": 0.36452056975188857,
+      "gamma": 0.0004700319438325147
+    },
+    "trials": 40,
+    "seconds": 128.49584794044495
+  },
+  "mlp_esm650_sqrt": {
+    "config": "mlp_esm650_sqrt",
+    "baseline": 0.3418870757533292,
+    "best": 0.349597274412508,
+    "improvement": 0.0077101986591787686,
+    "params": {
+      "shape": 2,
+      "alpha": 0.09091283280651452,
+      "learning_rate_init": 0.002438249587917721
+    },
+    "trials": 8,
+    "seconds": 427.3472857475281
+  },
+  "svr_esm_sqrt": {
+    "config": "svr_esm_sqrt",
+    "baseline": 0.27608585982331,
+    "best": 0.3730042082523196,
+    "improvement": 0.0969183484290096,
+    "params": {
+      "C": 52.775727600446444,
+      "epsilon": 1.47852710447365,
+      "gamma": 0.0029242280694587158
+    },
+    "trials": 40,
+    "seconds": 46.35919380187988
+  },
+  "svr_desc_sqrt": {
+    "config": "svr_desc_sqrt",
+    "baseline": 0.3056652145208971,
+    "best": 0.3771169099481876,
+    "improvement": 0.07145169542729046,
+    "params": {
+      "C": 67.7946020627426,
+      "epsilon": 1.0881875434735804,
+      "gamma": 0.005707545577509702
+    },
+    "trials": 40,
+    "seconds": 29.55135750770569
+  },
+  "knn_esm_sqrt": {
+    "config": "knn_esm_sqrt",
+    "baseline": 0.26104387771842397,
+    "best": 0.28368441294270386,
+    "improvement": 0.02264053522427989,
+    "params": {
+      "n_neighbors": 5
+    },
+    "trials": 40,
+    "seconds": 4.510161638259888
+  },
+  "xgb_desc_nnk_p08": {
+    "config": "xgb_desc_nnk_p08",
+    "baseline": 0.43275181287342224,
+    "best": 0.43655226858766316,
+    "improvement": 0.0038004557142409245,
+    "params": {
+      "n_estimators": 1600,
+      "learning_rate": 0.0741778411922604,
+      "max_depth": 5,
+      "min_child_weight": 10.716624725460688,
+      "subsample": 0.8115579679011617,
+      "colsample_bytree": 0.6408267366563594,
+      "reg_lambda": 15.199571569452793
+    },
+    "trials": 25,
+    "seconds": 307.68215560913086
+  }
+}

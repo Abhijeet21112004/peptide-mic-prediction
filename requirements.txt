@@ -1,0 +1,22 @@
+# Exact versions this project was developed and scored against.
+# Lower bounds would probably work; these are what the reported numbers came
+# from. fair-esm and torch are needed only to build the embedding caches,
+# train.py runs without them if the caches are present, or with --no-esm.
+
+numpy==2.4.4
+pandas==3.0.2
+scipy==1.17.1
+scikit-learn==1.8.0
+
+lightgbm==4.6.0
+xgboost==3.2.0
+catboost==1.2.10
+
+rapidfuzz==3.14.5         # fast normalised Levenshtein for the homology blocks
+
+# --- embeddings (optional; see README section 2.3) ----------------------
+torch==2.14.1             # CPU build is sufficient
+fair-esm==2.0.0
+
+# --- hyperparameter search (optional; tune.py only) --------------------
+optuna==4.8.0

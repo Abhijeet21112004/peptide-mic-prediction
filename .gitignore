@@ -1,0 +1,28 @@
+# Competition data: not ours to redistribute, and regenerable inputs.
+data/
+
+# Cached ESM-2 embeddings (13 MB) - rebuild with esm_embeddings.py
+cache/
+
+# Out-of-fold prediction caches and fine-tuning checkpoints
+oof/
+oof20/
+oof50/
+oof20r3/
+finetune/
+finetune35/
+ft_s1/
+ft_s2/
+
+# Optuna study database
+tune_studies.db
+
+# Prediction files for the competition's test set
+submission*.csv
+
+# Assignment packaging helper
+make_zip.py
+
+__pycache__/
+*.pyc
+.venv/
